@@ -20,9 +20,9 @@ if UserDefaults.standard.bool(forKey: "enregistre") {
     exit(0)
 }
 extension ExposurePair { var apertureLabelForTest: String { Format.aperture(aperture) } }
-// Le Yashica doit rendre exactement ce que rendait la version validée.
+// Le calcul doit rendre exactement ce que rendait la version validée.
 let y = Setup(body: Catalog.yashica, lens: Catalog.yashica.fixedLens!)
-typealias Old = Reference.Yashica
+typealias Old = Reference.Meter
 precondition(y.speeds.map(\.label) == Old.shutterSpeeds.map(\.label) && y.speeds.map(\.seconds) == Old.shutterSpeeds.map(\.seconds))
 precondition(y.apertures == Old.apertures && y.handheldLimit == 1.0 / 60)
 func same(_ a: [ExposurePair], _ b: [Reference.ExposurePair]) {
@@ -43,7 +43,7 @@ for i in -1000...2500 {
         if let c { precondition(Setup.fallback(for: c, in: y.pairs(ev: ev))?.aperture == Old.fallback(for: c, in: Old.pairs(evAtFilmSpeed: ev))?.aperture) }
     }
 }
-print("Yashica identique :", n, "comparaisons")
+print("Calcul identique :", n, "comparaisons")
 // Chaque proposition de changement donne sa raison.
 for i in -100...250 {
     let rows = y.pairs(ev: Double(i) / 10)
@@ -152,7 +152,7 @@ print("Écarts : ok")
 precondition(PhotoFormat.none.next == .landscape35 && PhotoFormat.square120.next == .none && PhotoFormat.landscape35.ratio == 1.5)
 // Mémoire : l'ISO et les appareils d'avant restent, le mode Pro part éteint.
 MainActor.assumeIsolated {
-    let name = "posemetre-test", d = UserDefaults(suiteName: name)!; d.removePersistentDomain(forName: name); d.set(200, forKey: "filmSpeed")
+    let name = "lightwise-test", d = UserDefaults(suiteName: name)!; d.removePersistentDomain(forName: name); d.set(200, forKey: "filmSpeed")
     precondition(FilmStore(defaults: d).iso == 200)
     let olds = ["bodies": try! JSONSerialization.jsonObject(with: JSONEncoder().encode([Catalog.yashica, Catalog.om2])),
                 "lenses": try! JSONSerialization.jsonObject(with: JSONEncoder().encode([Catalog.lenses[4]])),

@@ -1,10 +1,8 @@
 # Lightwise
 
-Anciens noms : Posemètre, Diaph. Le projet et ses fichiers gardent ce nom.
-
 Une app iPhone qui mesure la lumière et donne les couples diaphragme / vitesse
 pour la photo argentique. Elle sert à tout appareil : f/1,4 à f/32, 30 s à
-1/8000, et la pose B. Le calcul est validé sur une pellicule du Yashica Mat-124G.
+1/8000, et la pose B. Le calcul est validé sur une pellicule développée.
 
 ## Ce qu'elle fait
 
@@ -44,15 +42,15 @@ pour la photo argentique. Elle sert à tout appareil : f/1,4 à f/32, 30 s à
 1. Installez Xcode depuis l'App Store. Lancez-le une fois, acceptez la licence.
 2. Dans le Terminal :
    ```
-   cd ~/private/posemetre-124g
+   cd ~/private/lightwise
    xcodegen generate
-   open Posemetre124G.xcodeproj
+   open Lightwise.xcodeproj
    ```
    Pas besoin de `sudo xcode-select`. En ligne de commande, exportez
    `DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer` : la variable prend
    le pas sur `xcode-select` et ne demande pas de mot de passe.
 3. Dans Xcode : menu Xcode > Settings > Accounts, ajoutez votre identifiant Apple.
-4. Sélectionnez la cible `Posemetre124G`, onglet « Signing & Capabilities »,
+4. Sélectionnez la cible `Lightwise`, onglet « Signing & Capabilities »,
    cochez « Automatically manage signing », choisissez votre équipe personnelle.
 5. Sur l'iPhone : Réglages > Confidentialité et sécurité > Mode développeur,
    activez-le. L'iPhone redémarre. Sans cela, Xcode refuse d'installer l'app.
@@ -68,7 +66,7 @@ Avec un compte Apple gratuit, l'app cesse de se lancer au bout de 7 jours.
 Branchez l'iPhone, déverrouillez-le, puis :
 
 ```sh
-cd ~/private/posemetre-124g && ./deploy.sh
+cd ~/private/lightwise && ./deploy.sh
 ```
 
 Le script compile, installe et relance l'app. Il ne demande rien.
@@ -138,7 +136,7 @@ Un texte enregistré, comme l'étiquette d'une vitesse, ne se traduit jamais.
 | `Sources/CorrectionReminder.swift` | Rappel d'une correction restée active. |
 | `Sources/GearStore.swift` | Mode Pro : mémorise les appareils et objectifs. |
 | `Sources/GearSheet.swift` | Mode Pro : choix et ajout d'un appareil ou d'un objectif. |
-| `tests/run.sh` | Vérifie que les résultats du Yashica n'ont pas changé, et les langues. |
+| `tests/run.sh` | Vérifie que le calcul de référence n'a pas changé, et les langues. |
 | `tests/langues.py` | Compare les textes du code et ceux des catalogues. |
 | `Sources/LightMeter.swift` | Mesure par la caméra, lissage, calibration. |
 | `Sources/ContentView.swift` | Écran principal. |

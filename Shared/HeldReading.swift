@@ -34,7 +34,7 @@ struct HeldReading: Codable, Hashable {
     static let measureURL = URL(string: "lightwise://mesurer")!
 
     /// L'app écrit, le widget lit : ils ne partagent que ce groupe.
-    private static let store = UserDefaults(suiteName: "group.com.alexnataf.posemetre124g")
+    private static let store = UserDefaults(suiteName: "group.com.alexnataf.lightwise")
     private static let storeKey = "held"
 
     static func save(_ reading: HeldReading?) {

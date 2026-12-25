@@ -31,8 +31,8 @@ struct ExposurePair: Identifiable {
     let recommended: Bool
 }
 
-enum Yashica {
-    /// Yashinon 80 mm f/3.5. Échelle gravée du Mat-124G.
+enum Meter {
+    /// Échelle gravée de l'objectif 80 mm f/3.5 de référence.
     static let apertures: [Double] = [3.5, 4, 5.6, 8, 11, 16, 22, 32]
 
     /// Obturateur Copal SV : 1 s à 1/500 s, plus la pose B.

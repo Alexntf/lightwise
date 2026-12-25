@@ -49,7 +49,7 @@ final class GearStore: ObservableObject {
         return Setup(body: current.body, lens: current.lens)
     }
 
-    /// « 124G », ou « OM-2 · 50 » quand l'objectif se change.
+    /// « Rolleiflex », ou « OM-2 · 50 » quand l'objectif se change.
     var name: String? {
         current.map { $0.body.fixedLens == nil ? "\($0.body.shortName) · \(Int($0.lens.focal))" : $0.body.shortName }
     }

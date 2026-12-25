@@ -1,5 +1,5 @@
 #!/bin/sh
-# Vérifie que le calcul du Yashica n'a pas bougé, que le catalogue est sain, et
+# Vérifie que le calcul de référence n'a pas bougé, que le catalogue est sain, et
 # que chaque texte existe dans toutes les langues.
 set -e
 cd "$(dirname "$0")/.."
@@ -23,7 +23,7 @@ mkdir -p "$APP/MacOS" "$APP/Resources"
 xcrun xcstringstool compile Shared/Localizable.xcstrings -o "$APP/Resources"
 plutil -create xml1 "$APP/Info.plist"
 plutil -insert CFBundleExecutable -string t "$APP/Info.plist"
-plutil -insert CFBundleIdentifier -string posemetre.test "$APP/Info.plist"
+plutil -insert CFBundleIdentifier -string lightwise.test "$APP/Info.plist"
 plutil -insert CFBundleDevelopmentRegion -string \
   "$(plutil -extract CFBundleDevelopmentRegion raw Sources/Info.plist)" "$APP/Info.plist"
 swiftc -Onone tests/main.swift tests/Reference.swift Sources/Setup.swift Sources/Format.swift Sources/Film.swift Sources/Gear.swift Sources/Exposure.swift Sources/Catalog*.swift Sources/GearStore.swift Sources/PhotoEffect.swift Sources/PairLabels.swift Sources/CorrectionReminder.swift Sources/SoftStyle.swift Shared/HeldReading.swift -o "$APP/MacOS/t"

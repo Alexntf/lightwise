@@ -3,7 +3,7 @@ import SwiftUI
 import WidgetKit
 
 @main
-struct PosemetreWidgets: WidgetBundle {
+struct LightwiseWidgets: WidgetBundle {
     var body: some Widget {
         HeldReadingWidget()
         BulbTimerActivity()

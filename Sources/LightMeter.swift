@@ -50,7 +50,7 @@ final class LightMeter: ObservableObject {
     nonisolated(unsafe) private var device: AVCaptureDevice?
     private var timer: Timer?
     private var smoothed: Double?
-    private let sessionQueue = DispatchQueue(label: "posemetre.session")
+    private let sessionQueue = DispatchQueue(label: "lightwise.session")
 
     init() {
         let stored = UserDefaults.standard.object(forKey: Self.calibrationKey) as? Double
@@ -99,7 +99,7 @@ final class LightMeter: ObservableObject {
                 if self.session.canAddInput(input) {
                     self.session.addInput(input)
                 } else {
-                    throw NSError(domain: "posemetre", code: 1,
+                    throw NSError(domain: "lightwise", code: 1,
                                   userInfo: [NSLocalizedDescriptionKey: String(localized: "Entrée caméra refusée.")])
                 }
                 self.session.commitConfiguration()
