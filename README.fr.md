@@ -1,27 +1,38 @@
-<p align="center"><img src="docs/images/icon.png" width="128" alt="Icône de Lightwise"></p>
-<h1 align="center">Lightwise</h1>
-<p align="center">Un posemètre pour la photo argentique, sur iPhone.<br><b>Choisissez votre photo, pas des chiffres.</b></p>
-<p align="center"><a href="README.md">English</a> · Français</p>
+<h1 align="center"><img src="docs/images/banniere-fr.png" alt="Lightwise. Un posemètre pour la photo argentique, sur iPhone. Choisissez votre photo, pas des chiffres."></h1>
 
-<p align="center"><img src="docs/images/screens-fr.png" width="720" alt="Les 3 modes : Conseil, Ouverture et Vitesse"></p>
-<p align="center"><sub>Captures du simulateur iOS. Sur un iPhone, la zone noire montre la caméra.</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/iOS-17%2B-ee764e?style=flat-square" alt="iOS 17+">
+  <img src="https://img.shields.io/badge/SwiftUI-c45068?style=flat-square" alt="SwiftUI">
+  <img src="https://img.shields.io/badge/6_langues-7a3e7a?style=flat-square" alt="6 langues">
+  <img src="https://img.shields.io/badge/données_collectées-aucune-3a3068?style=flat-square" alt="Aucune donnée collectée">
+</p>
 
-## Ce qu'elle fait
+<p align="center"><a href="README.md">English</a> · <b>Français</b></p>
 
-Visez la scène avec votre iPhone. Lightwise propose 3 réglages, du fond flou au tout
-net. Prenez celui qui donne la photo que vous voulez. Réglez ensuite le diaphragme et
-la vitesse sur votre appareil argentique.
+## Une lumière, 3 photos
+
+<p align="center"><img src="docs/images/trois-fr.png" alt="La même scène à f/2,8 avec un fond flou, à f/8, et à f/16 où tout est net"></p>
+
+La même lumière peut donner des photos très différentes. La plupart des posemètres
+affichent des chiffres. Lightwise montre ce que chaque réglage change sur la photo.
+
+1. **Visez** la scène avec votre iPhone.
+2. **Choisissez** la photo que vous voulez, du fond flou au tout net.
+3. **Réglez** le diaphragme et la vitesse sur votre appareil argentique.
 
 C'est un posemètre. Il ne prend pas de photo.
 
-- **Des mots simples.** Chaque réglage montre son effet : fond flou ou net, mouvement figé ou non, main levée ou trépied.
-- **3 modes.** Conseil donne les réglages. Avec Ouverture ou Vitesse, vous fixez une valeur et l'app trouve l'autre.
-- **31 pellicules.** Kodak, CineStill et Ilford. L'app corrige les poses de plus de 1 seconde.
-- **Chrono de pose B.** Il part du temps corrigé et vous prévient quand ouvrir et fermer.
-- **Guide de nuit.** Il montre comment mesurer une ruelle éclairée par un lampadaire, avec ou sans neige.
-- **Widget de l'écran verrouillé.** Il garde le dernier réglage figé. Un appui relance une mesure.
-- **Mode Pro.** Choisissez votre boîtier et votre objectif. L'app ne propose alors que leurs réglages.
-- **6 langues.** Français, anglais, allemand, espagnol, italien et japonais.
+## Ce qu'il y a dedans
+
+| | |
+|---|---|
+| 💬 **Des mots simples** | Fond flou ou net, mouvement figé ou non, main levée ou trépied. |
+| 🎚️ **3 modes** | Conseil donne les réglages. Avec Ouverture ou Vitesse, vous fixez une valeur et l'app trouve l'autre. |
+| 🎞️ **31 pellicules** | Kodak, CineStill et Ilford. L'app corrige les poses de plus de 1 seconde. |
+| ⏱️ **Chrono de pose B** | Il part du temps corrigé et vous prévient quand ouvrir et fermer. |
+| 🏮 **Guide de nuit** | Comment mesurer une ruelle éclairée par un lampadaire, avec ou sans neige. |
+| 🔒 **Widget de l'écran verrouillé** | Il garde le dernier réglage figé. Un appui relance une mesure. |
+| 📷 **Mode Pro** | Choisissez votre boîtier et votre objectif. L'app ne propose alors que leurs réglages. |
 
 ## Vie privée
 
@@ -59,3 +70,5 @@ avec [Claude Code](https://claude.com/claude-code).
 
 Les noms de films et d'appareils appartiennent à leurs propriétaires. Cette app n'est
 liée à aucun d'eux.
+
+Dans les images, les scènes du viseur sont des dessins.

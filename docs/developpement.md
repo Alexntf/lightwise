@@ -126,6 +126,7 @@ Un texte enregistré, comme l'étiquette d'une vitesse, ne se traduit jamais.
 | `Widget/` | Extension : widget de l'écran verrouillé et chrono de pose B. |
 | `tools/langues.py` | Les traductions, une ligne par texte. |
 | `tools/icon.py` | Dessine l'icône. |
+| `tools/presentation.py` | Dessine les images du README et du dépôt. |
 
 Le projet Xcode est généré par `xcodegen generate` à partir de `project.yml`.
 

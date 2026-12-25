@@ -1,27 +1,38 @@
-<p align="center"><img src="docs/images/icon.png" width="128" alt="Lightwise icon"></p>
-<h1 align="center">Lightwise</h1>
-<p align="center">A light meter for film cameras, on iPhone.<br><b>Choose your photo, not the numbers.</b></p>
-<p align="center">English · <a href="README.fr.md">Français</a></p>
+<h1 align="center"><img src="docs/images/banniere-en.png" alt="Lightwise. A light meter for film cameras, on iPhone. Choose your photo, not the numbers."></h1>
 
-<p align="center"><img src="docs/images/screens-en.png" width="720" alt="The 3 modes: Advice, Aperture and Shutter"></p>
-<p align="center"><sub>Screens from the iOS simulator. On an iPhone, the black area shows the camera.</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/iOS-17%2B-ee764e?style=flat-square" alt="iOS 17+">
+  <img src="https://img.shields.io/badge/SwiftUI-c45068?style=flat-square" alt="SwiftUI">
+  <img src="https://img.shields.io/badge/6_languages-7a3e7a?style=flat-square" alt="6 languages">
+  <img src="https://img.shields.io/badge/data_collected-none-3a3068?style=flat-square" alt="No data collected">
+</p>
 
-## What it does
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
 
-Aim your iPhone at the scene. Lightwise offers 3 settings, from a blurry backdrop
-to all sharp. Take the one that makes the photo you want. Then set the aperture and
-the shutter speed on your film camera.
+## One light, 3 photos
+
+<p align="center"><img src="docs/images/trois-en.png" alt="The same scene at f/2.8 with a soft backdrop, at f/8, and at f/16 with all sharp"></p>
+
+The same light can give very different photos. Most meters show you numbers.
+Lightwise shows you what each setting does to the photo.
+
+1. **Aim** your iPhone at the scene.
+2. **Choose** the photo that you want, from a blurry backdrop to all sharp.
+3. **Set** the aperture and the shutter speed on your film camera.
 
 It is a light meter. It does not take photos.
 
-- **Plain words.** Each setting shows its effect: soft or sharp backdrop, frozen motion or not, handheld or tripod.
-- **3 modes.** Advice gives the settings. Aperture or Shutter lets you fix one value, and the app finds the other.
-- **31 films.** Kodak, CineStill and Ilford. The app corrects exposures longer than 1 second.
-- **Bulb timer.** It starts from the corrected time and tells you when to open and close the shutter.
-- **Night guide.** It shows how to meter an alley that a street lamp lights, with or without snow.
-- **Lock Screen widget.** It keeps your last held setting. One tap starts a new reading.
-- **Pro mode.** Choose your camera and lens. The app then offers only the settings that they have.
-- **6 languages.** English, French, German, Spanish, Italian and Japanese.
+## What is inside
+
+| | |
+|---|---|
+| 💬 **Plain words** | Soft or sharp backdrop, frozen motion or not, handheld or tripod. |
+| 🎚️ **3 modes** | Advice gives the settings. With Aperture or Shutter, you fix one value and the app finds the other. |
+| 🎞️ **31 films** | Kodak, CineStill and Ilford. The app corrects exposures longer than 1 second. |
+| ⏱️ **Bulb timer** | It starts from the corrected time and tells you when to open and close the shutter. |
+| 🏮 **Night guide** | How to meter an alley that a street lamp lights, with or without snow. |
+| 🔒 **Lock Screen widget** | It keeps your last held setting. One tap starts a new reading. |
+| 📷 **Pro mode** | Choose your camera and lens. The app then offers only the settings that they have. |
 
 ## Privacy
 
@@ -56,3 +67,5 @@ SwiftUI, AVFoundation and WidgetKit, with no external library. The code was writ
 with [Claude Code](https://claude.com/claude-code).
 
 Film and camera names belong to their owners. This app is not affiliated with them.
+
+The scenes in the camera area of the images are drawings.
