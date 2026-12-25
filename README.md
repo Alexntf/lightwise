@@ -9,11 +9,11 @@
 
 <p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
 
-## One light, 3 photos
+## One scene, 2 photos
 
-<p align="center"><img src="docs/images/trois-en.png" alt="The same scene at f/2.8 with a soft backdrop, at f/8, and at f/16 with all sharp"></p>
+<p align="center"><img src="docs/images/deux-en.png" alt="The same peppers at f/1.8 with a blurry backdrop, and at f/16 with most of them sharp"></p>
 
-The same light can give very different photos. Most meters show you numbers.
+The aperture changes what is sharp, and so the whole photo. Most meters show you numbers.
 Lightwise shows you what each setting does to the photo.
 
 1. **Aim** your iPhone at the scene.
@@ -68,4 +68,4 @@ with [Claude Code](https://claude.com/claude-code).
 
 Film and camera names belong to their owners. This app is not affiliated with them.
 
-The scenes in the camera area of the images are drawings.
+The app screens come from the iOS simulator. We added real photos in the camera area. See the [photo credits](docs/photos/CREDITS.md).

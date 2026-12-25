@@ -9,11 +9,11 @@
 
 <p align="center"><a href="README.md">English</a> · <b>Français</b></p>
 
-## Une lumière, 3 photos
+## Une scène, 2 photos
 
-<p align="center"><img src="docs/images/trois-fr.png" alt="La même scène à f/2,8 avec un fond flou, à f/8, et à f/16 où tout est net"></p>
+<p align="center"><img src="docs/images/deux-fr.png" alt="Les mêmes piments à f/1,8 avec un fond flou, et à f/16 où presque tout est net"></p>
 
-La même lumière peut donner des photos très différentes. La plupart des posemètres
+Le diaphragme change ce qui est net, donc toute la photo. La plupart des posemètres
 affichent des chiffres. Lightwise montre ce que chaque réglage change sur la photo.
 
 1. **Visez** la scène avec votre iPhone.
@@ -71,4 +71,4 @@ avec [Claude Code](https://claude.com/claude-code).
 Les noms de films et d'appareils appartiennent à leurs propriétaires. Cette app n'est
 liée à aucun d'eux.
 
-Dans les images, les scènes du viseur sont des dessins.
+Les écrans viennent du simulateur iOS. De vraies photos sont ajoutées dans le viseur. Voir les [crédits photo](docs/photos/CREDITS.md).
