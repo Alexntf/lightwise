@@ -180,5 +180,5 @@ AVFoundation le demande.
 ## App Store
 
 - `tools/fiche.py NOM` écrit la fiche en 6 langues dans `appstore/`, et vérifie les limites d'Apple.
-- `tools/icon.py` dessine l'icône choisie : 7 ronds qui se touchent en un point. Les autres pistes restent dans `appstore/`.
+- `tools/icon.py` dessine l'icône choisie : 6 formes pleines, comme du papier découpé. Les autres pistes restent dans `appstore/`.
 - `appstore/site/` contient les pages de confidentialité et d'aide. Remplacez `[NOM]`, `[EMAIL]` et `[DATE]` avant de les publier.

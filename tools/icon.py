@@ -1,4 +1,4 @@
-"""Dessine l'icône de Lightwise : 7 ouvertures qui se ferment vers la lumière."""
+"""Dessine l'icône de Lightwise : 6 ouvertures à plat qui se ferment vers la lumière."""
 from pathlib import Path
-from lignes import aube7
-aube7().save(Path(__file__).parent.parent / "Sources/Assets.xcassets/AppIcon.appiconset/icon.png")
+from main_levee import soleil
+soleil().save(Path(__file__).parent.parent / "Sources/Assets.xcassets/AppIcon.appiconset/icon.png")
