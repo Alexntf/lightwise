@@ -7,3 +7,5 @@ archives/*.tgz
 exemples/
 __pycache__/
 *.xcuserstate
+# Identifiants de l'iPhone et de l'équipe Apple.
+local.env

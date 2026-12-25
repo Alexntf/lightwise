@@ -53,8 +53,6 @@ targets:
         SWIFT_VERSION: "5.0"
         GENERATE_INFOPLIST_FILE: NO
         CODE_SIGN_STYLE: Automatic
-        # Équipe personnelle gratuite, lue depuis les comptes Xcode.
-        DEVELOPMENT_TEAM: EQUIPE
         SWIFT_EMIT_LOC_STRINGS: NO
         # Xcode 26 isole tout sur MainActor par défaut, ce qui casse les appels
         # AVFoundation faits sur la file de session.
@@ -90,6 +88,5 @@ targets:
         SWIFT_VERSION: "5.0"
         GENERATE_INFOPLIST_FILE: NO
         CODE_SIGN_STYLE: Automatic
-        DEVELOPMENT_TEAM: EQUIPE
         SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
         SWIFT_STRICT_CONCURRENCY: minimal
