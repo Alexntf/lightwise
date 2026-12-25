@@ -21,7 +21,7 @@ Le chrono part sur le temps corrigé et prévient à l'ouverture et à la fermet
 
 ET AUSSI
 • Touchez l'image pour mesurer un point précis.
-• Figez la mesure : elle reste sur l'écran verrouillé et dans la Dynamic Island.
+• Figez la mesure : un widget la garde sur l'écran verrouillé.
 • Correction d'exposition de −2 à +2.
 • Cadre 35 mm ou 120.
 • Mode Pro : seulement les réglages de votre appareil et de votre objectif.

@@ -21,7 +21,7 @@ Empieza con el tiempo corregido y te avisa cuándo abrir y cerrar el obturador.
 
 ADEMÁS
 • Toca la imagen para medir un punto.
-• Fija la medición: se queda en la pantalla bloqueada y en la Dynamic Island.
+• Fija la medición: un widget la guarda en la pantalla bloqueada.
 • Compensación de exposición de −2 a +2.
 • Marco de 35 mm o 120.
 • Modo Pro: solo los ajustes de tu cámara y tu objetivo.

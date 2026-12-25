@@ -21,7 +21,7 @@ The timer starts from the corrected time and alerts you when to open and close t
 
 ALSO
 • Tap the image to meter a spot.
-• Hold the reading: it stays on the Lock Screen and in the Dynamic Island.
+• Hold the reading: a widget keeps it on the Lock Screen.
 • Exposure compensation from −2 to +2.
 • 35mm or 120 frame.
 • Pro mode: only the settings of your own camera and lens.

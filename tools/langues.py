@@ -46,7 +46,10 @@ La mesure ne bouge plus, même si vous reculez.|The reading stays put, even if y
 La neige est blanche : sans +1, elle sortirait grise.|Snow is white: without +1 it would come out grey.|Schnee ist weiß: Ohne +1 würde er grau.|La nieve es blanca: sin +1 saldría gris.|La neve è bianca: senza +1 verrebbe grigia.|雪は白いもの。+1にしないと灰色に写ります。
 Le sol doit remplir l'image, sans la lampe ni votre ombre.|The ground should fill the frame, without the lamp or your shadow.|Der Boden soll das Bild füllen, ohne Lampe und ohne deinen Schatten.|El suelo debe llenar la imagen, sin la farola ni tu sombra.|Il suolo deve riempire l'immagine, senza il lampione né la tua ombra.|街灯や自分の影を入れず、地面で画面を満たします。
 Mesure actuelle|Current reading|Aktuelle Messung|Medición actual|Misura attuale|現在の測光値
-Mesure ancienne|Old reading|Alte Messung|Medición antigua|Misura vecchia|古い測光値
+Mesurer|Meter|Messen|Medir|Misura|測る
+Dernière mesure|Last reading|Letzte Messung|Última medición|Ultima misura|最後の測光
+Votre réglage. Un appui relance une mesure.|Your setting. Tap to meter again.|Deine Einstellung. Tippen misst neu.|Tu ajuste. Toca para medir otra vez.|I tuoi valori. Tocca per misurare di nuovo.|設定を表示。タップで測り直します。
+Remesurer|Meter again|Neu messen|Medir otra vez|Misura di nuovo|測り直す
 Mesurer une ruelle la nuit|Metering an alley at night|Eine Gasse bei Nacht messen|Medir un callejón de noche|Misurare un vicolo di notte|夜の路地を測る
 Mesure…|Metering…|Messung…|Midiendo…|Misuro…|測光中…
 Neige|Snow|Schnee|Nieve|Neve|雪

@@ -5,48 +5,8 @@ import WidgetKit
 @main
 struct PosemetreWidgets: WidgetBundle {
     var body: some Widget {
-        HeldReadingActivity()
+        HeldReadingWidget()
         BulbTimerActivity()
-    }
-}
-
-struct HeldReadingActivity: Widget {
-    var body: some WidgetConfiguration {
-        ActivityConfiguration(for: HeldReadingAttributes.self) { context in
-            LockScreenCard(reading: context.state, isStale: context.isStale)
-                .activityBackgroundTint(.black.opacity(0.8))
-                .activitySystemActionForegroundColor(.white)
-        } dynamicIsland: { context in
-            let color: Color = context.isStale ? .orange : context.state.main.map(context.state.color) ?? .white
-            return DynamicIsland {
-                DynamicIslandExpandedRegion(.leading) {
-                    Text(context.state.settingsLabel)
-                        .font(.caption.weight(.medium))
-                        .padding(.leading, 6)
-                }
-                DynamicIslandExpandedRegion(.trailing) {
-                    Text(context.state.measuredAt, style: .time)
-                        .font(.caption.weight(.medium))
-                        .foregroundStyle(context.isStale ? .orange : .white)
-                        .padding(.trailing, 6)
-                }
-                DynamicIslandExpandedRegion(.bottom) {
-                    ChoicesRow(reading: context.state, shutterSize: 26)
-                        .opacity(context.isStale ? 0.5 : 1)
-                }
-            } compactLeading: {
-                Text(context.state.main?.aperture ?? "—")
-                    .font(.system(.body, design: .rounded).weight(.medium))
-            } compactTrailing: {
-                Text(context.state.main?.shutter ?? "—")
-                    .font(.system(.body, design: .rounded).weight(.semibold))
-                    .foregroundStyle(color)
-                    .minimumScaleFactor(0.6)
-            } minimal: {
-                Image(systemName: "camera.aperture").foregroundStyle(color)
-            }
-            .keylineTint(color)
-        }
     }
 }
 

@@ -31,7 +31,7 @@ Le chrono part sur le temps corrigé et prévient à l'ouverture et à la fermet
 
 ET AUSSI
 • Touchez l'image pour mesurer un point précis.
-• Figez la mesure : elle reste sur l'écran verrouillé et dans la Dynamic Island.
+• Figez la mesure : un widget la garde sur l'écran verrouillé.
 • Correction d'exposition de −2 à +2.
 • Cadre 35 mm ou 120.
 • Mode Pro : seulement les réglages de votre appareil et de votre objectif.
@@ -67,7 +67,7 @@ The timer starts from the corrected time and alerts you when to open and close t
 
 ALSO
 • Tap the image to meter a spot.
-• Hold the reading: it stays on the Lock Screen and in the Dynamic Island.
+• Hold the reading: a widget keeps it on the Lock Screen.
 • Exposure compensation from −2 to +2.
 • 35mm or 120 frame.
 • Pro mode: only the settings of your own camera and lens.
@@ -103,7 +103,7 @@ Der Timer startet mit der korrigierten Zeit und meldet, wann du den Verschluss �
 
 AUSSERDEM
 • Tippe auf das Bild, um einen Punkt zu messen.
-• Messung fixieren: Sie bleibt auf dem Sperrbildschirm und in der Dynamic Island.
+• Messung fixieren: Ein Widget zeigt sie auf dem Sperrbildschirm.
 • Belichtungskorrektur von −2 bis +2.
 • Rahmen für 35 mm oder 120.
 • Pro-Modus: nur die Einstellungen deiner Kamera und deines Objektivs.
@@ -139,7 +139,7 @@ Empieza con el tiempo corregido y te avisa cuándo abrir y cerrar el obturador.
 
 ADEMÁS
 • Toca la imagen para medir un punto.
-• Fija la medición: se queda en la pantalla bloqueada y en la Dynamic Island.
+• Fija la medición: un widget la guarda en la pantalla bloqueada.
 • Compensación de exposición de −2 a +2.
 • Marco de 35 mm o 120.
 • Modo Pro: solo los ajustes de tu cámara y tu objetivo.
@@ -175,7 +175,7 @@ Parte dal tempo corretto e ti avvisa quando aprire e chiudere l'otturatore.
 
 INOLTRE
 • Tocca l'immagine per misurare un punto.
-• Blocca la misura: resta sulla schermata di blocco e nella Dynamic Island.
+• Blocca la misura: un widget la mostra sulla schermata di blocco.
 • Compensazione dell'esposizione da −2 a +2.
 • Cornice 35 mm o 120.
 • Modalità Pro: solo le impostazioni della tua fotocamera e del tuo obiettivo.
@@ -211,7 +211,7 @@ Kodak、CineStill、Ilfordの31種類から選択。ISO感度を設定し、1秒
 
 そのほか
 ・画面をタップしてスポット測光。
-・測光値を固定すると、ロック画面とDynamic Islandに表示。
+・測光値を固定すると、ロック画面のウィジェットに表示。
 ・−2から+2までの露出補正。
 ・35mmと120のフレーム。
 ・プロモード：お使いのカメラとレンズで使える設定だけを表示。

@@ -127,6 +127,13 @@ final class LightMeter: ObservableObject {
 
     // MARK: - Mesure
 
+    /// Oublie la scène d'avant : la prochaine lecture part de zéro.
+    func restart() {
+        smoothed = nil
+        isStable = false
+        ev100 = nil
+    }
+
     private func startPolling() {
         timer?.invalidate()
         let timer = Timer(timeInterval: 0.12, repeats: true) { [weak self] _ in

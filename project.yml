@@ -13,7 +13,7 @@ targets:
     platform: iOS
     sources:
       - path: Sources
-        excludes: ["Info.plist"]
+        excludes: ["Info.plist", "*.entitlements"]
       - path: Shared
     dependencies:
       - target: PosemetreWidget
@@ -28,6 +28,9 @@ targets:
         NSSupportsLiveActivities: true
         # Aucun chiffrement propre à l'app : évite la question à chaque envoi.
         ITSAppUsesNonExemptEncryption: false
+        CFBundleURLTypes:
+          - CFBundleURLName: mesurer
+            CFBundleURLSchemes: [lightwise]
         UILaunchScreen: {}
         UIUserInterfaceStyle: Dark
         UISupportedInterfaceOrientations:
@@ -35,6 +38,10 @@ targets:
         UIRequiredDeviceCapabilities:
           - arm64
           - video-camera
+    entitlements:
+      path: Sources/Posemetre.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.alexnataf.posemetre124g]
     settings:
       base:
         PRODUCT_NAME: Posemetre
@@ -53,13 +60,13 @@ targets:
         # AVFoundation faits sur la file de session.
         SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
         SWIFT_STRICT_CONCURRENCY: minimal
-  # Affiche la mesure figée : Dynamic Island et écran verrouillé.
+  # Widget de l'écran verrouillé, et compte à rebours de la pose B.
   PosemetreWidget:
     type: app-extension
     platform: iOS
     sources:
       - path: Widget
-        excludes: ["Info.plist"]
+        excludes: ["Info.plist", "*.entitlements"]
       - path: Shared
     info:
       path: Widget/Info.plist
@@ -70,6 +77,10 @@ targets:
         CFBundleDevelopmentRegion: en
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widget/PosemetreWidget.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.alexnataf.posemetre124g]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.alexnataf.posemetre124g.widget

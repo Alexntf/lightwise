@@ -21,7 +21,7 @@ Parte dal tempo corretto e ti avvisa quando aprire e chiudere l'otturatore.
 
 INOLTRE
 • Tocca l'immagine per misurare un punto.
-• Blocca la misura: resta sulla schermata di blocco e nella Dynamic Island.
+• Blocca la misura: un widget la mostra sulla schermata di blocco.
 • Compensazione dell'esposizione da −2 a +2.
 • Cornice 35 mm o 120.
 • Modalità Pro: solo le impostazioni della tua fotocamera e del tuo obiettivo.

@@ -21,7 +21,7 @@ Der Timer startet mit der korrigierten Zeit und meldet, wann du den Verschluss �
 
 AUSSERDEM
 • Tippe auf das Bild, um einen Punkt zu messen.
-• Messung fixieren: Sie bleibt auf dem Sperrbildschirm und in der Dynamic Island.
+• Messung fixieren: Ein Widget zeigt sie auf dem Sperrbildschirm.
 • Belichtungskorrektur von −2 bis +2.
 • Rahmen für 35 mm oder 120.
 • Pro-Modus: nur die Einstellungen deiner Kamera und deines Objektivs.

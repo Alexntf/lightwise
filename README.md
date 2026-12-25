@@ -28,8 +28,9 @@ pour la photo argentique. Elle sert à tout appareil : f/1,4 à f/32, 30 s à
 - Elle passe en pose B au-delà de la vitesse la plus lente, et prévient quand il y
   a trop de lumière.
 - Le bouton « Figer » bloque la mesure, pour viser puis lire.
-- La mesure figée reste visible dans la Dynamic Island et sur l'écran
-  verrouillé. Après 1 h, elle est signalée comme ancienne.
+- Widget de l'écran verrouillé, à ajouter sous l'heure : il montre le dernier
+  réglage figé. Après 15 min, il le signale comme ancien. Après 1 h, il l'efface.
+- Un appui sur le widget ouvre l'app et relance une mesure.
 - Une correction de −2 à +2 éclaircit (+) ou assombrit (−) la
   photo. Elle revient à 0 au lancement de l'app.
 - Chaque ligne montre l'effet sur la photo : flou du fond selon le

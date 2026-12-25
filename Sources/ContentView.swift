@@ -28,6 +28,8 @@ struct ContentView: View {
     @State private var showCorrection = false
     @State private var showReminder = false
     @State private var leftAt: Date?
+    /// Ouverte depuis le widget : l'app mesure, elle ne remontre pas l'ancienne lecture.
+    @State private var opensLive = false
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -111,9 +113,15 @@ struct ContentView: View {
         .sensoryFeedback(.selection, trigger: correction)
         .onChange(of: fixed) { syncHeldReading() }
         .sensoryFeedback(.selection, trigger: fixed)
+        // Au premier lancement, l'adresse peut arriver avant ou après onAppear.
+        .onOpenURL { url in
+            guard url == HeldReading.measureURL else { return }
+            opensLive = true
+            measureAgain()
+        }
         .onAppear {
             if let reading = heldReading.restore() {
-                held = Held(ev100: reading.ev100, at: reading.measuredAt)
+                if !opensLive { held = Held(ev100: reading.ev100, at: reading.measuredAt) }
                 if let chosen = reading.chosenAperture, setup.apertures.contains(chosen) {
                     aperture = chosen
                     mode = .aperture
@@ -244,7 +252,7 @@ struct ContentView: View {
     /// L'heure de la mesure figée. Orange quand la lumière a pu changer.
     private func heldLabel(since date: Date) -> some View {
         TimelineView(.periodic(from: date, by: 60)) { context in
-            let old = context.date.timeIntervalSince(date) >= HeldReading.lifetime
+            let old = context.date.timeIntervalSince(date) >= HeldReading.staleAfter
             Label {
                 old ? Text("Figé à \(date, style: .time) · ancien") : Text("Figé à \(date, style: .time)")
             } icon: {
@@ -503,6 +511,7 @@ struct ContentView: View {
             self.pendingHold = nil
         } else if held != nil {
             held = nil
+            heldReading.release()
         } else if meter.isStable {
             freeze()
         } else {
@@ -520,6 +529,20 @@ struct ContentView: View {
         }
     }
 
+    /// Un appui sur le widget : tout de suite une mesure neuve de toute la scène.
+    private func measureAgain() {
+        pendingHold?.cancel()
+        pendingHold = nil
+        held = nil
+        heldReading.release()
+        resetSpot()
+        meter.restart()
+        // Une feuille restée ouverte cacherait la mesure.
+        showFilm = false
+        showCorrection = false
+        showCalibration = false
+    }
+
     private func freeze() {
         held = meter.ev100.map { Held(ev100: $0, at: .now) }
     }
@@ -528,8 +551,6 @@ struct ContentView: View {
     private func syncHeldReading() {
         if let held {
             heldReading.show(ev100: held.ev100, measuredAt: held.at, setup: setup, film: film.stock, filmSpeed: filmSpeed, correction: correction, fixed: fixed)
-        } else {
-            heldReading.hide()
         }
     }
 

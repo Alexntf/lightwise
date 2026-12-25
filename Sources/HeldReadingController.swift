@@ -1,30 +1,28 @@
 import ActivityKit
 import Foundation
+import WidgetKit
 
-/// Garde la mesure figée visible dans la Dynamic Island et sur l'écran
-/// verrouillé. Sans autorisation « Activités en direct », ne fait rien.
+/// Garde la dernière mesure figée : pour le widget de l'écran verrouillé, et
+/// pour la remettre à l'écran si iOS ferme l'app.
 @MainActor
 final class HeldReadingController {
-    private var current: Activity<HeldReadingAttributes>?
-    /// Les appels ActivityKit sont asynchrones : cette file garde leur ordre.
-    private var queue: Task<Void, Never>?
+    /// Vrai quand l'app a repris la mesure directe : le widget garde l'ancien
+    /// réglage, mais il ne revient pas figer l'écran au lancement suivant.
+    private let releasedKey = "heldReleased"
+    private var shown: HeldReading?
 
-    /// Mesure encore affichée si iOS a fermé l'app entre-temps. Rend la
-    /// mesure à remettre à l'écran, et retire les mesures trop anciennes.
+    /// La mesure à remettre à l'écran, si elle est encore figée et récente.
     func restore() -> HeldReading? {
-        guard current == nil else { return nil }
+        // Une ancienne version affichait une carte : on retire celle qui reste.
         for activity in Activity<HeldReadingAttributes>.activities {
-            if current == nil, isShown(activity), activity.content.state.expiresAt > .now {
-                current = activity
-            } else {
-                end(activity)
-            }
+            Task { await activity.end(nil, dismissalPolicy: .immediate) }
         }
-        return current?.content.state
+        guard !UserDefaults.standard.bool(forKey: releasedKey),
+              let reading = HeldReading.load(), reading.expiresAt > .now else { return nil }
+        return reading
     }
 
     func show(ev100: Double, measuredAt: Date, setup: Setup, film: FilmStock?, filmSpeed: Int, correction: Int, fixed: FixedSetting?) {
-        let shown = current.flatMap { isShown($0) ? $0 : nil }
         let ev = Film.ev(iso: filmSpeed, ev100: ev100, correction: correction)
         let rows = setup.heldPairs(ev: ev, fixed: fixed).corrected(for: film)
         var chosenAperture: Double?, chosenShutter: String?
@@ -46,35 +44,18 @@ final class HeldReadingController {
                       overexposed: $0.isMisexposed)
             }
         )
+        UserDefaults.standard.set(false, forKey: releasedKey)
         // Trop de lumière même au réglage extrême : rien d'utile à montrer.
-        guard !reading.choices.isEmpty else { return hide() }
-
-        let content = ActivityContent(state: reading, staleDate: reading.expiresAt)
-        if let shown {
-            enqueue { await shown.update(content) }
-        } else if ActivityAuthorizationInfo().areActivitiesEnabled {
-            current = try? Activity.request(attributes: HeldReadingAttributes(), content: content)
-        }
+        let next = reading.choices.isEmpty ? nil : reading
+        guard next == nil || next != shown else { return }
+        shown = next
+        HeldReading.save(next)
+        WidgetCenter.shared.reloadAllTimelines()
     }
 
-    func hide() {
-        if let current { end(current) }
-        current = nil
-    }
-
-    private func isShown(_ activity: Activity<HeldReadingAttributes>) -> Bool {
-        activity.activityState == .active || activity.activityState == .stale
-    }
-
-    private func end(_ activity: Activity<HeldReadingAttributes>) {
-        enqueue { await activity.end(nil, dismissalPolicy: .immediate) }
-    }
-
-    private func enqueue(_ work: @escaping () async -> Void) {
-        let before = queue
-        queue = Task {
-            await before?.value
-            await work()
-        }
+    /// L'app mesure de nouveau. Le widget garde l'ancien réglage, et sert à
+    /// revenir mesurer d'un geste.
+    func release() {
+        UserDefaults.standard.set(true, forKey: releasedKey)
     }
 }

@@ -26,8 +26,24 @@ struct HeldReading: Codable, Hashable {
     var gear: String?
     let choices: [Choice]
 
-    /// Au-delà, la lumière a trop changé pour s'y fier.
+    /// Au-delà, la mesure est signalée comme ancienne : mieux vaut remesurer.
+    static let staleAfter: TimeInterval = 15 * 60
+    /// Au-delà, elle ne revient plus à l'écran au lancement de l'app.
     static let lifetime: TimeInterval = 3600
+    /// Ce qu'ouvre un appui sur le widget : l'app, en mesure directe.
+    static let measureURL = URL(string: "lightwise://mesurer")!
+
+    /// L'app écrit, le widget lit : ils ne partagent que ce groupe.
+    private static let store = UserDefaults(suiteName: "group.com.alexnataf.posemetre124g")
+    private static let storeKey = "held"
+
+    static func save(_ reading: HeldReading?) {
+        store?.set(reading.flatMap { try? JSONEncoder().encode($0) }, forKey: storeKey)
+    }
+
+    static func load() -> HeldReading? {
+        store?.data(forKey: storeKey).flatMap { try? JSONDecoder().decode(HeldReading.self, from: $0) }
+    }
 
     static func formatCorrection(_ value: Int) -> String {
         value == 0 ? "0" : (value > 0 ? "+" : "−") + "\(abs(value))"
