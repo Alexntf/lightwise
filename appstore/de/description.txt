@@ -1,0 +1,29 @@
+Ein einfacher Belichtungsmesser für deine Filmkameras. Zielen, Blende und Zeit ablesen, Kamera einstellen.
+
+DREI ARTEN ZU MESSEN
+• Empfehlung: 3 passende Einstellungen, von unscharfem Hintergrund bis alles scharf.
+• Blende: Du legst die Blende fest, die Zeit folgt.
+• Zeit: Du legst die Zeit fest, die Blende folgt.
+
+WAS ES IM FOTO BEWIRKT
+Jede Einstellung sagt, was sie ändert: Hintergrund weich oder scharf, Bewegung eingefroren, aus der Hand oder Stativ.
+
+FILME UND LANGE BELICHTUNGEN
+Wähle aus 31 Filmen von Kodak, CineStill und Ilford. Die App stellt die ISO ein und korrigiert Belichtungen über 1 Sekunde. Gibt es keine Angabe des Herstellers, steht „geschätzt“ dabei.
+
+BULB-TIMER
+Der Timer startet mit der korrigierten Zeit und meldet, wann du den Verschluss öffnest und schließt.
+
+AUSSERDEM
+• Tippe auf das Bild, um einen Punkt zu messen.
+• Messung fixieren: Sie bleibt auf dem Sperrbildschirm und in der Dynamic Island.
+• Belichtungskorrektur von −2 bis +2.
+• Rahmen für 35 mm oder 120.
+• Pro-Modus: nur die Einstellungen deiner Kamera und deines Objektivs.
+
+OHNE KONTO, OHNE WERBUNG
+Die App speichert und sendet kein Bild. Sie sammelt keine Daten.
+
+Gemessen wird das reflektierte Licht mit der iPhone-Kamera. Vergleiche die Messung einmal mit einem Belichtungsmesser, dem du vertraust, und passe sie in den Einstellungen an.
+
+Film- und Kameranamen gehören ihren Inhabern. Diese App steht mit keinem von ihnen in Verbindung.

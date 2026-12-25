@@ -1,0 +1,1 @@
+exposure,aperture,shutter,iso,analog,35mm,120,medium format,bulb,timer,long exposure,reciprocity,ev

@@ -1,0 +1,1 @@
+cellule,lumière,exposition,diaphragme,vitesse,iso,film,moyen format,120,35mm,pose longue,nuit,f16

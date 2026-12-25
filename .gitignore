@@ -1,0 +1,9 @@
+build/
+DerivedData/
+*.xcodeproj
+.DS_Store
+# Sauvegardes d’avant Git, et photos d’exemple : elles restent sur le Mac.
+archives/*.tgz
+exemples/
+__pycache__/
+*.xcuserstate

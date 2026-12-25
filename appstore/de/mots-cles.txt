@@ -1,0 +1,1 @@
+analog,blende,belichtung,verschlusszeit,iso,kleinbild,mittelformat,120,35mm,bulb,timer,licht,lw

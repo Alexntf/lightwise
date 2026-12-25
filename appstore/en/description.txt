@@ -1,0 +1,29 @@
+A simple light meter for your film cameras. Aim, read the aperture and shutter speed, set your camera.
+
+THREE WAYS TO METER
+• Advice: 3 correct settings, from blurry backdrop to all sharp.
+• Aperture: you set the aperture, the shutter speed follows.
+• Shutter: you set the shutter speed, the aperture follows.
+
+SEE WHAT IT DOES TO THE PHOTO
+Each setting tells you what it changes: soft or sharp backdrop, frozen motion, handheld or tripod.
+
+FILM STOCKS AND LONG EXPOSURES
+Choose from 31 Kodak, CineStill and Ilford films. The app sets the ISO and corrects exposures longer than 1 second. When the maker publishes no figure, the app says “estimated”.
+
+BULB TIMER
+The timer starts from the corrected time and alerts you when to open and close the shutter.
+
+ALSO
+• Tap the image to meter a spot.
+• Hold the reading: it stays on the Lock Screen and in the Dynamic Island.
+• Exposure compensation from −2 to +2.
+• 35mm or 120 frame.
+• Pro mode: only the settings of your own camera and lens.
+
+NO ACCOUNT, NO ADS
+The app never saves or sends an image. It collects no data.
+
+This is a reflected-light meter that uses the iPhone camera. Compare it once with a meter you trust and adjust it in Settings.
+
+Film and camera names belong to their owners. This app is not affiliated with any of them.
