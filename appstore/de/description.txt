@@ -1,12 +1,17 @@
-Ein einfacher Belichtungsmesser für deine Filmkameras. Zielen, Blende und Zeit ablesen, Kamera einstellen.
+Wähle dein Foto, nicht die Zahlen.
 
-DREI ARTEN ZU MESSEN
-• Empfehlung: 3 passende Einstellungen, von unscharfem Hintergrund bis alles scharf.
+Richte dein iPhone auf das Motiv. Die App schlägt 3 Einstellungen vor, von unscharfem Hintergrund bis alles scharf. Nimm die, die zu deinem Foto passt, und stelle Blende und Zeit an deiner Filmkamera ein.
+
+IN EINFACHEN WORTEN
+Hintergrund weich oder scharf. Bewegung eingefroren oder nicht. Aus der Hand oder mit Stativ. Du weißt vor dem Auslösen, wie das Foto aussehen wird.
+
+LIEBER SELBST ENTSCHEIDEN?
 • Blende: Du legst die Blende fest, die Zeit folgt.
 • Zeit: Du legst die Zeit fest, die Blende folgt.
+Passt eine Einstellung nicht zum Licht, sagt die App warum und schlägt die nächstliegende vor.
 
-WAS ES IM FOTO BEWIRKT
-Jede Einstellung sagt, was sie ändert: Hintergrund weich oder scharf, Bewegung eingefroren, aus der Hand oder Stativ.
+AUCH NACHTS
+Eine Anleitung zeigt Schritt für Schritt, wie du eine Gasse mit Straßenlaterne misst, mit oder ohne Schnee.
 
 FILME UND LANGE BELICHTUNGEN
 Wähle aus 31 Filmen von Kodak, CineStill und Ilford. Die App stellt die ISO ein und korrigiert Belichtungen über 1 Sekunde. Gibt es keine Angabe des Herstellers, steht „geschätzt“ dabei.

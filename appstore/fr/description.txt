@@ -1,12 +1,17 @@
-Un posemètre simple pour vos appareils argentiques. Visez, lisez l'ouverture et la vitesse, réglez votre appareil.
+Choisissez votre photo, pas des chiffres.
 
-TROIS FAÇONS DE MESURER
-• Conseil : 3 réglages justes, du fond flou au tout net.
+Visez la scène avec votre iPhone. L'app propose 3 réglages, du fond flou au tout net. Prenez celui qui fait la photo que vous voulez, puis reportez l'ouverture et la vitesse sur votre appareil argentique.
+
+EN MOTS SIMPLES
+Fond flou ou net. Mouvement figé ou non. À main levée ou sur trépied. Vous savez à quoi ressemblera la photo avant de déclencher.
+
+VOUS PRÉFÉREZ DÉCIDER ?
 • Ouverture : vous fixez le diaphragme, la vitesse suit.
 • Vitesse : vous fixez la vitesse, le diaphragme suit.
+Si le réglage ne convient pas à la lumière, l'app dit pourquoi et propose le plus proche.
 
-COMPRENDRE L'EFFET SUR LA PHOTO
-Chaque réglage dit ce qu'il change : fond flou ou net, mouvement figé, main levée ou trépied.
+LA NUIT AUSSI
+Un guide montre, étape par étape, comment mesurer une ruelle éclairée par un lampadaire, avec ou sans neige.
 
 PELLICULES ET POSES LONGUES
 Choisissez parmi 31 films Kodak, CineStill et Ilford. L'app règle l'ISO et corrige les poses de plus de 1 seconde. Quand le fabricant ne publie pas de chiffre, l'app écrit « estimé ».

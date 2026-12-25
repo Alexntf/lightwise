@@ -1,12 +1,17 @@
-Un esposimetro semplice per le tue fotocamere a pellicola. Inquadra, leggi diaframma e tempo, imposta la fotocamera.
+Scegli la tua foto, non i numeri.
 
-TRE MODI DI MISURARE
-• Consiglio: 3 impostazioni corrette, dallo sfondo sfocato al tutto nitido.
+Inquadra la scena con l'iPhone. L'app propone 3 impostazioni, dallo sfondo sfocato al tutto nitido. Prendi quella che fa la foto che vuoi, poi imposta diaframma e tempo sulla tua fotocamera a pellicola.
+
+IN PAROLE SEMPLICI
+Sfondo morbido o nitido. Movimento congelato o no. A mano libera o su treppiede. Sai come sarà la foto prima di scattare.
+
+PREFERISCI DECIDERE TU?
 • Diaframma: fissi il diaframma, il tempo segue.
 • Tempo: fissi il tempo, il diaframma segue.
+Se un'impostazione non è adatta alla luce, l'app dice perché e propone la più vicina.
 
-CAPISCI L'EFFETTO SULLA FOTO
-Ogni impostazione dice cosa cambia: sfondo morbido o nitido, azione congelata, a mano libera o treppiede.
+ANCHE DI NOTTE
+Una guida mostra passo per passo come misurare un vicolo illuminato da un lampione, con o senza neve.
 
 PELLICOLE E POSE LUNGHE
 Scegli tra 31 pellicole Kodak, CineStill e Ilford. L'app imposta l'ISO e corregge le pose oltre 1 secondo. Se il produttore non pubblica dati, l'app scrive «stimato».

@@ -1,12 +1,17 @@
-Un fotómetro sencillo para tus cámaras de película. Apunta, lee el diafragma y la velocidad, ajusta tu cámara.
+Elige tu foto, no los números.
 
-TRES FORMAS DE MEDIR
-• Consejo: 3 ajustes correctos, del fondo borroso a todo nítido.
+Apunta a la escena con tu iPhone. La app propone 3 ajustes, del fondo borroso a todo nítido. Quédate con el que hace la foto que quieres y pon el diafragma y la velocidad en tu cámara de película.
+
+EN PALABRAS SENCILLAS
+Fondo suave o nítido. Movimiento congelado o no. A pulso o con trípode. Sabes cómo será la foto antes de disparar.
+
+¿PREFIERES DECIDIR TÚ?
 • Diafragma: fijas el diafragma y la velocidad lo sigue.
 • Velocidad: fijas la velocidad y el diafragma la sigue.
+Si un ajuste no encaja con la luz, la app dice por qué y propone el más cercano.
 
-ENTIENDE EL EFECTO EN LA FOTO
-Cada ajuste dice lo que cambia: fondo suave o nítido, acción congelada, a pulso o con trípode.
+TAMBIÉN DE NOCHE
+Una guía muestra paso a paso cómo medir un callejón iluminado por una farola, con o sin nieve.
 
 PELÍCULAS Y EXPOSICIONES LARGAS
 Elige entre 31 películas Kodak, CineStill e Ilford. La app ajusta el ISO y corrige las exposiciones de más de 1 segundo. Si el fabricante no publica cifras, la app indica «estimado».

@@ -1,12 +1,17 @@
-A simple light meter for your film cameras. Aim, read the aperture and shutter speed, set your camera.
+Choose your photo, not the numbers.
 
-THREE WAYS TO METER
-• Advice: 3 correct settings, from blurry backdrop to all sharp.
+Aim your iPhone at the scene. The app offers 3 settings, from blurry backdrop to all sharp. Take the one that makes the photo you want, then set the aperture and shutter speed on your film camera.
+
+IN PLAIN WORDS
+Soft or sharp backdrop. Frozen motion or not. Handheld or tripod. You know what the photo will look like before you press the shutter.
+
+PREFER TO DECIDE?
 • Aperture: you set the aperture, the shutter speed follows.
 • Shutter: you set the shutter speed, the aperture follows.
+If a setting does not suit the light, the app says why and offers the closest one.
 
-SEE WHAT IT DOES TO THE PHOTO
-Each setting tells you what it changes: soft or sharp backdrop, frozen motion, handheld or tripod.
+AT NIGHT TOO
+A guide shows, step by step, how to meter an alley lit by a street lamp, with or without snow.
 
 FILM STOCKS AND LONG EXPOSURES
 Choose from 31 Kodak, CineStill and Ilford films. The app sets the ISO and corrects exposures longer than 1 second. When the maker publishes no figure, the app says “estimated”.
