@@ -11,10 +11,10 @@ tests/run.sh >/dev/null 2>&1 || { echo "Tests en échec : lancez tests/run.sh"; 
 xcodegen generate >/dev/null
 # Release : la version de mise au point est plus lente sur le téléphone.
 xcodebuild -project Lightwise.xcodeproj -scheme Lightwise -sdk iphoneos26.5 \
-  -configuration Release -allowProvisioningUpdates build 2>&1 \
+  -configuration Release -derivedDataPath build/dd -allowProvisioningUpdates build 2>&1 \
   | grep -E "error:|BUILD (SUCCEEDED|FAILED)"
 
-APP=$(ls -d ~/Library/Developer/Xcode/DerivedData/Lightwise-*/Build/Products/Release-iphoneos/Lightwise.app | head -1)
+APP=build/dd/Build/Products/Release-iphoneos/Lightwise.app
 xcrun devicectl device install app --device "$DEVICE" "$APP" 2>&1 | grep -E "App installed|error"
 xcrun devicectl device process launch --device "$DEVICE" com.alexnataf.lightwise 2>&1 \
   | grep -iE "Launched|error"
